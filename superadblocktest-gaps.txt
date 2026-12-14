@@ -44,6 +44,27 @@
 !||s.youtube.com^
 ! NEVER block redirector.googlevideo.com: it breaks YouTube playback
 
+! Added from blockmeter.io test 2026-12-15 (Pro++/Ultimate/OISD tracker hits, low breakage):
+||conversions-config.reddit.com^
+||chartbeat.com^
+||app.callrail.com^
+||s.on-device.com^
+||us.posthog.com^
+||tapmad.gotrackier.com^
+||web.pisano.com.tr^
+||appdriver.jp^
+||rma.hs-plus.com^
+||www.mintnav.com^
+||www.ahagamecenter.com^
+||luckywatch.pro^
+||socigames.com^
+||panel.surveyeah.com^
+||web.bitlabs.ai^
+||freecash.com^
+||timebucks.com^
+! Not blocked on purpose: validate.perfdrive.com (bot check, breaks shops), loox.io (shop reviews),
+! www.addtoany.com (share buttons), ip-api.com/ipinfo.io/ipapi.co (break apps that look up location)
+
 ! ===== TIER 3: breaks things, uncomment only if you don't need them =====
 ! Facebook/Instagram: kills FB/IG apps, "Login with Facebook", embeds
 !||graph.facebook.com^
