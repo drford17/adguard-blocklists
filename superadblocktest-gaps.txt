@@ -1,0 +1,80 @@
+! Title: superadblocktest.com gaps (red items)
+! Description: Not blocked by HaGeZi Apple + Pro + TIF + Bypass. Checked 2026-12-14.
+! Note: Most of these are deliberately ALLOWED by HaGeZi, some even in Ultimate,
+!       because blocking them breaks things. Tier 1 is safe, Tier 2 is mostly safe,
+!       Tier 3 is commented out because it WILL break something.
+! Path rules (track.customer.io/events, vk.com/rtrg) can't be blocked by DNS.
+
+! ===== TIER 1: pure tracking, safe (Pro++/Ultimate block these) =====
+||prd.jwpltx.com^
+||a.klaviyo.com^
+||analytics.pinterest.com^
+||snap.licdn.com^
+||analytics.twitter.com^
+||app.appsflyer.com^
+||adjust.com^
+||kochava.com^
+||rudderstack.com^
+||api.segment.io^
+||eu.posthog.com^
+||us.i.posthog.com^
+||udc.yahoo.com^
+||doubleverify.com^
+||st.dynamicyield.com^
+
+! ===== TIER 2: ads/AB-testing, mostly fine, occasional breakage =====
+||cd.connatix.com^
+||capi.connatix.com^
+||mssl.fwmrm.net^
+||cdn.optimizely.com^
+||cdn.dynamicyield.com^
+||clientstream.launchdarkly.com^
+||quantcast.com^
+||statdynamic.com^
+! dai.google.com = Google ad insertion in live streams; some streams stop playing if blocked
+||dai.google.com^
+! ngfts.lge.com = LG TV service; may also handle firmware updates, so skip if you own an LG TV
+||ngfts.lge.com^
+
+! ===== TIER 3: breaks things, uncomment only if you don't need them =====
+! Facebook/Instagram: kills FB/IG apps, "Login with Facebook", embeds
+!||graph.facebook.com^
+!||connect.facebook.net^
+!||graph.instagram.com^
+!||i.instagram.com^
+! Video players themselves (JW Player, Connatix player)
+!||ssl.p.jwpcdn.com^
+!||vid.connatix.com^
+! Cookie banners: some sites go blank or keep asking
+!||cdn.cookielaw.org^
+!||consent.trustarc.com^
+!||cdn.privacy-mgmt.com^
+! Support chat / push notifications / signup forms
+!||widget.intercom.io^
+!||cdn.onesignal.com^
+!||api.onesignal.com^
+!||static.klaviyo.com^
+!||widgets.pinterest.com^
+! Links in emails stop working
+!||customer.io^
+!||track.customer.io^
+!||click.mailchimp.com^
+! Checkout fraud checks: payments can fail
+!||siftscience.com^
+! App deep links (open-in-app links) break
+!||appsflyer.com^
+!||bnc.lt^
+! Affiliate redirects: links on deal and review sites stop working
+!||go.skimresources.com^
+!||redirector.skimresources.com^
+!||go.redirectingat.com^
+!||redirect.viglink.com^
+!||www.awin1.com^
+!||zenaps.com^
+!||prf.hn^
+!||t.pepperjamnetwork.com^
+!||www.anrdoezrs.net^
+!||www.dpbolvw.net^
+!||www.tkqlhce.com^
+!||shareasale.com^
+!||click.linksynergy.com^

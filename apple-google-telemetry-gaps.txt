@@ -1,0 +1,75 @@
+! Title: Apple + Google telemetry gaps
+! Description: Rules not covered by HaGeZi Apple Tracker + Pro + TIF + DoH/VPN Bypass (checked 2026-12-14)
+! Sources: HaGeZi Ultimate, AdGuard DNS filter
+
+! ===== APPLE =====
+||adattributionservice.itunes.apple.com^
+||crashwebservices.apple.com^
+||events.awusw2.sbz.apple.com^
+||events-analytics.apple.com.akamaized.net^
+||securemetrics-z.v.aaplimg.com^
+||securemetrics.experience.apple^
+||drupalmetrics.ppg.apple.com^
+||iwork-events.apple.com^
+||finalcut-events.apple.com^
+||finalcut-camera-events.apple.com^
+||logicpro-events.apple.com^
+||pixelmator-events.infoapps.apple.com^
+||events.shazam.apple.com^
+||shazam-insights.cdn-apple.com^
+||books-analytics-events.news.apple-dns.net^
+||notes-analytics-events.news.apple-dns.net^
+||stocks-analytics-events.news.apple-dns.net^
+||weather-analytics-events.news.apple-dns.net^
+! no iCloud in use:
+||probe.icloud.com^
+
+! ===== GOOGLE: Android / Chrome / account telemetry =====
+||android-context-data.googleapis.com^
+||chromereporting-pa.googleapis.com^
+||chromecontentsuggestions-pa.googleapis.com^
+||chromefeedcontentsuggestions-pa.googleapis.com^
+||feedback-pa.googleapis.com^
+||feedback-pa.clients6.google.com^
+||firebasepredictions.googleapis.com^
+||footprints-pa.googleapis.com^
+||locationhistory-pa.googleapis.com^
+||locationhistoryaggregates-pa.googleapis.com^
+||locationhistoryplacedetails-pa.googleapis.com^
+||logging.clients6.google.com^
+||measurement.googleapis.com^
+||mobilenetworkscoring-pa.googleapis.com^
+||performanceparameters.googleapis.com^
+||peoplestackwebexperiments-pa.clients6.google.com^
+||scone-pa.googleapis.com^
+||scone-pa.clients6.google.com^
+||searchpromo-pa.googleapis.com^
+||surveys.googleapis.com^
+||tracedepot-pa.googleapis.com^
+||wirelessdevicestats.googleapis.com^
+
+! ===== GOOGLE: ads / ad measurement =====
+||adservice.google.com^
+||adservice.google.at^
+||adservice.google.de^
+||pagead-tpc.l.google.com^
+||s0-2mdn-net.l.google.com^
+||admob-creative.googleusercontent.com^
+||pixel.withgoogle.com^
+||3p.ampproject.net^
+||clickserve.eu.dartsearch.net^
+||clickserve.uk.dartsearch.net^
+||clickserve.us2.dartsearch.net^
+
+! ===== GOOGLE: deliberately allowed by Pro (breakage risk) =====
+! Uncomment only if you accept: Google Shopping/Search ad clicks fail,
+! some affiliate redirects break, some sites' forms/cookie banners break.
+!||doubleclick.net^
+!||googleadservices.com^
+!||googletagmanager.com^
+!||googletagservices.com^
+!||www-googletagmanager.l.google.com^
+
+! ===== GOOGLE: Assistant / Discover sync (may break features) =====
+!||geller-pa.googleapis.com^
+!||gellerproxy-pa.googleapis.com^
