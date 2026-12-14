@@ -61,15 +61,18 @@
 ||clickserve.uk.dartsearch.net^
 ||clickserve.us2.dartsearch.net^
 
-! ===== GOOGLE: deliberately allowed by Pro (breakage risk) =====
+! ===== GOOGLE: allowed by Pro, blocked here on request (Google ad clicks + some site forms may break) =====
 ! Uncomment only if you accept: Google Shopping/Search ad clicks fail,
 ! some affiliate redirects break, some sites' forms/cookie banners break.
-!||doubleclick.net^
-!||googleadservices.com^
-!||googletagmanager.com^
-!||googletagservices.com^
-!||www-googletagmanager.l.google.com^
+||ad.doubleclick.net^
+||googleadservices.com^
+||googletagmanager.com^
+||googletagservices.com^
+||www-googletagmanager.l.google.com^
 
 ! ===== GOOGLE: Assistant / Discover sync (may break features) =====
 !||geller-pa.googleapis.com^
 !||gellerproxy-pa.googleapis.com^
+
+! Google IMA SDK (video ads); some sites' video players may not start
+||imasdk.googleapis.com^
