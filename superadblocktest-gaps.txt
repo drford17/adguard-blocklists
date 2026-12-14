@@ -107,3 +107,6 @@
 !||www.tkqlhce.com^
 !||shareasale.com^
 !||click.linksynergy.com^
+
+! Reddit ads pixel endpoint (redditstatic.com NOT blocked: it is Reddit's own CDN)
+||alb.reddit.com^

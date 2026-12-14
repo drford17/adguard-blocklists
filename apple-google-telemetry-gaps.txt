@@ -64,7 +64,7 @@
 ! ===== GOOGLE: allowed by Pro, blocked here on request (Google ad clicks + some site forms may break) =====
 ! Uncomment only if you accept: Google Shopping/Search ad clicks fail,
 ! some affiliate redirects break, some sites' forms/cookie banners break.
-||ad.doubleclick.net^
+||doubleclick.net^
 ||googleadservices.com^
 ||googletagmanager.com^
 ||googletagservices.com^
