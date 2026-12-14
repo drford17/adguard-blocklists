@@ -36,6 +36,14 @@
 ! ngfts.lge.com = LG TV service; may also handle firmware updates, so skip if you own an LG TV
 ||ngfts.lge.com^
 
+! Added after re-test 2026-12-15:
+||rubiconproject.com^
+||ironsource.mobi^
+||tagmanager.google.com^
+! s.youtube.com = YouTube watch stats; blocking can break watch history/resume
+!||s.youtube.com^
+! NEVER block redirector.googlevideo.com: it breaks YouTube playback
+
 ! ===== TIER 3: breaks things, uncomment only if you don't need them =====
 ! Facebook/Instagram: kills FB/IG apps, "Login with Facebook", embeds
 !||graph.facebook.com^
